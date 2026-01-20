@@ -1,0 +1,13 @@
+# Ignorar carpetas de datos pesados
+ArticularyWordRecognition/
+spectrograms_eemd_hht/
+hht_spectrograms_cache/
+
+# Ignorar archivos de datos sueltos
+*.ts
+*.arff
+
+# Ignorar archivos temporales y de sistema
+__pycache__/
+*.ipynb_checkpoints
+.DS_Store

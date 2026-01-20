@@ -1,0 +1,21 @@
+name: proyecto_ts
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - jupyter
+  - notebook
+  - seaborn
+  - matplotlib
+  - pandas
+  - scikit-image
+  - numpy
+  - opencv
+  - librosa
+  - pytorch-cuda=11.8
+  - torchaudio
+  - torchvision
+  - pytorch
+  - imbalanced-learn
+  - scikit-learn
+prefix: F:\anaconda3\envs\proyecto_ts
